@@ -1,8 +1,21 @@
 const regionsEl = document.getElementById("regions");
 const cardsEl = document.getElementById("cards");
 const countEl = document.getElementById("count");
+const mapEl = document.getElementById("map");
+
+// 장소가 아직 없는 지역에서 지도를 맞출 중심점
+const REGION_CENTER = {
+  서울: [37.5665, 126.978],
+  부산: [35.1796, 129.0756],
+  강릉: [37.7519, 128.8761],
+  제주: [33.3617, 126.5292],
+};
+const KOREA_CENTER = [36.3, 127.8];
 
 let data = { regions: [], places: [] };
+let map = null;
+let markerLayer = null;
+let entries = []; // { card, marker } 쌍: 카드와 마커를 함께 강조하기 위함
 
 function el(tag, attrs = {}, text) {
   const node = document.createElement(tag);
@@ -11,13 +24,85 @@ function el(tag, attrs = {}, text) {
   return node;
 }
 
+function setupMap() {
+  if (typeof L === "undefined") {
+    mapEl.classList.add("map-error");
+    mapEl.textContent = "지도를 불러오지 못했어요. 인터넷 연결을 확인해 주세요.";
+    return;
+  }
+  map = L.map(mapEl, { scrollWheelZoom: false }).setView(KOREA_CENTER, 7);
+  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 18,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+  }).addTo(map);
+  markerLayer = L.layerGroup().addTo(map);
+}
+
+function pinIcon(num) {
+  return L.divIcon({
+    className: "",
+    html: `<div class="pin">${num}</div>`,
+    iconSize: [30, 30],
+    iconAnchor: [15, 15],
+    popupAnchor: [0, -16],
+  });
+}
+
+function popupContent(p) {
+  const box = el("div", { className: "popup" });
+  box.append(el("strong", {}, p.name), el("span", {}, p.desc));
+  return box;
+}
+
+function highlight(index) {
+  entries.forEach(({ card, marker }, i) => {
+    const on = i === index;
+    card.classList.toggle("active", on);
+    marker?.getElement()?.querySelector(".pin")?.classList.toggle("active", on);
+  });
+}
+
+function focusPlace(index) {
+  highlight(index);
+  const { marker } = entries[index];
+  if (!marker) return;
+  map.setView(marker.getLatLng(), Math.max(map.getZoom(), 13));
+  marker.openPopup();
+}
+
+function updateMap(region, places) {
+  if (!map) return [];
+  markerLayer.clearLayers();
+  const markers = places.map((p, i) => {
+    if (typeof p.lat !== "number" || typeof p.lng !== "number") return null;
+    const marker = L.marker([p.lat, p.lng], { icon: pinIcon(i + 1), title: p.name })
+      .bindPopup(popupContent(p))
+      .on("click", () => {
+        highlight(i);
+        entries[i].card.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      });
+    markerLayer.addLayer(marker);
+    return marker;
+  });
+
+  const points = markers.filter(Boolean).map((m) => m.getLatLng());
+  if (points.length) {
+    map.fitBounds(L.latLngBounds(points), { padding: [40, 40], maxZoom: 13 });
+  } else {
+    map.setView(REGION_CENTER[region] || KOREA_CENTER, REGION_CENTER[region] ? 10 : 7);
+  }
+  return markers;
+}
+
 function showRegion(region) {
   for (const btn of regionsEl.children) {
     btn.setAttribute("aria-pressed", String(btn.dataset.region === region));
   }
 
   const places = data.places.filter((p) => p.region === region);
+  const markers = updateMap(region, places);
   cardsEl.replaceChildren();
+  entries = [];
 
   if (places.length === 0) {
     countEl.textContent = "";
@@ -26,19 +111,29 @@ function showRegion(region) {
   }
 
   countEl.textContent = `${region}에서 갈 만한 곳 ${places.length}곳`;
-  for (const p of places) {
-    const card = el("article", { className: "card" });
-    card.append(
-      el("span", { className: "kind" }, p.kind),
-      el("h2", {}, p.name),
-      el("p", {}, p.desc),
-      el("a", { href: p.source, target: "_blank", rel: "noopener noreferrer" }, "참고 자료 보기 →")
-    );
+  places.forEach((p, i) => {
+    const card = el("article", { className: "card", tabIndex: 0 });
+    const head = el("div", { className: "card-head" });
+    head.append(el("span", { className: "num" }, String(i + 1)), el("h2", {}, p.name));
+    const link = el("a", { href: p.source, target: "_blank", rel: "noopener noreferrer" }, "참고 자료 보기 →");
+    link.addEventListener("click", (e) => e.stopPropagation());
+    card.append(el("span", { className: "kind" }, p.kind), head, el("p", {}, p.desc), link);
+
+    card.addEventListener("click", () => focusPlace(i));
+    card.addEventListener("keydown", (e) => {
+      if (e.target === card && (e.key === "Enter" || e.key === " ")) {
+        e.preventDefault();
+        focusPlace(i);
+      }
+    });
+
     cardsEl.append(card);
-  }
+    entries.push({ card, marker: markers[i] || null });
+  });
 }
 
 async function init() {
+  setupMap();
   try {
     const res = await fetch("data/places.json");
     if (!res.ok) throw new Error(res.status);

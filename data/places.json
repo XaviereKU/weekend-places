@@ -1,124 +1,163 @@
 {
-  "regions": ["서울", "부산", "강릉", "제주"],
+  "regions": [
+    "서울",
+    "부산",
+    "강릉",
+    "제주"
+  ],
   "places": [
     {
       "region": "서울",
       "name": "경복궁",
       "desc": "조선의 중심이던 서울 대표 궁궐",
       "kind": "궁궐",
-      "source": "https://mediahub.seoul.go.kr/archives/2013628"
+      "source": "https://mediahub.seoul.go.kr/archives/2013628",
+      "lat": 37.5796,
+      "lng": 126.977
     },
     {
       "region": "서울",
       "name": "창덕궁",
       "desc": "후원 숲이 아름다운 조선 궁궐",
       "kind": "궁궐",
-      "source": "https://www.ivisitkorea.com/seoul-itinerary/"
+      "source": "https://www.ivisitkorea.com/seoul-itinerary/",
+      "lat": 37.5794,
+      "lng": 126.991
     },
     {
       "region": "서울",
       "name": "북촌한옥마을",
       "desc": "경복궁과 창덕궁 사이 한옥 골목",
       "kind": "마을",
-      "source": "https://mediahub.seoul.go.kr/archives/2013402"
+      "source": "https://mediahub.seoul.go.kr/archives/2013402",
+      "lat": 37.5826,
+      "lng": 126.9831
     },
     {
       "region": "서울",
       "name": "N서울타워",
       "desc": "남산 꼭대기에서 서울을 내려다보는 탑",
       "kind": "전망대",
-      "source": "https://kr.trip.com/blog/seoul-15-attractions-guide"
+      "source": "https://kr.trip.com/blog/seoul-15-attractions-guide",
+      "lat": 37.5512,
+      "lng": 126.9882
     },
     {
       "region": "서울",
       "name": "국립중앙박물관",
       "desc": "한국 최대 규모의 국립 박물관",
       "kind": "박물관",
-      "source": "https://www.seoul.go.kr/story/seoulhistory/pc.html"
+      "source": "https://www.seoul.go.kr/story/seoulhistory/pc.html",
+      "lat": 37.5239,
+      "lng": 126.9803
     },
     {
       "region": "서울",
       "name": "북한산",
       "desc": "도심 가까이 바위 봉우리가 솟은 국립공원",
       "kind": "산",
-      "source": "https://www.excursionmania.com/ko/attractions/47/217"
+      "source": "https://www.excursionmania.com/ko/attractions/47/217",
+      "lat": 37.6588,
+      "lng": 126.9779
     },
     {
       "region": "부산",
       "name": "해운대해수욕장",
       "desc": "한국을 대표하는 여름 해변",
       "kind": "바다",
-      "source": "https://www.wikitree.co.kr/articles/393423"
+      "source": "https://www.wikitree.co.kr/articles/393423",
+      "lat": 35.1587,
+      "lng": 129.1604
     },
     {
       "region": "부산",
       "name": "광안리해수욕장",
       "desc": "광안대교 야경이 펼쳐지는 해변",
       "kind": "바다",
-      "source": "https://www.haniseoul.com/ko/guides/korea/3-days-in-busan"
+      "source": "https://www.haniseoul.com/ko/guides/korea/3-days-in-busan",
+      "lat": 35.1532,
+      "lng": 129.1186
     },
     {
       "region": "부산",
       "name": "태종대",
       "desc": "오륙도가 보이는 절벽 해안 절경",
       "kind": "해안",
-      "source": "https://www.wikitree.co.kr/articles/393423"
+      "source": "https://www.wikitree.co.kr/articles/393423",
+      "lat": 35.0532,
+      "lng": 129.0873
     },
     {
       "region": "부산",
       "name": "감천문화마을",
       "desc": "산비탈 알록달록한 집과 골목길 마을",
       "kind": "마을",
-      "source": "https://www.wikitree.co.kr/articles/393423"
+      "source": "https://www.wikitree.co.kr/articles/393423",
+      "lat": 35.0975,
+      "lng": 129.0106
     },
     {
       "region": "부산",
       "name": "해동용궁사",
       "desc": "바닷가 바위 위에 자리한 사찰",
       "kind": "사찰",
-      "source": "https://www.reportera.co.kr/travel/haedong-yonggungsa-temple-busan/"
+      "source": "https://www.reportera.co.kr/travel/haedong-yonggungsa-temple-busan/",
+      "lat": 35.1883,
+      "lng": 129.2233
     },
     {
       "region": "부산",
       "name": "자갈치시장",
       "desc": "부산 바다 맛이 모인 대표 수산시장",
       "kind": "시장",
-      "source": "https://www.wikitree.co.kr/articles/393423"
+      "source": "https://www.wikitree.co.kr/articles/393423",
+      "lat": 35.0967,
+      "lng": 129.0305
     },
     {
       "region": "강릉",
       "name": "경포대",
       "desc": "관동팔경의 으뜸, 경포호 옆 누각",
       "kind": "누각",
-      "source": "https://m.seoul.co.kr/news/2015/04/30/20150430026004"
+      "source": "https://m.seoul.co.kr/news/2015/04/30/20150430026004",
+      "lat": 37.7955,
+      "lng": 128.8966
     },
     {
       "region": "강릉",
       "name": "정동진",
       "desc": "바다와 가장 가까운 역, 해돋이 명소",
       "kind": "바다",
-      "source": "https://m.seoul.co.kr/news/2015/04/30/20150430026004"
+      "source": "https://m.seoul.co.kr/news/2015/04/30/20150430026004",
+      "lat": 37.6915,
+      "lng": 129.0342
     },
     {
       "region": "강릉",
       "name": "오죽헌",
       "desc": "신사임당과 율곡이 살았던 옛집",
       "kind": "고택",
-      "source": "https://m.seoul.co.kr/news/2015/04/30/20150430026004"
+      "source": "https://m.seoul.co.kr/news/2015/04/30/20150430026004",
+      "lat": 37.7792,
+      "lng": 128.8787
     },
     {
       "region": "강릉",
       "name": "안목해변 커피거리",
       "desc": "바다를 따라 카페가 늘어선 해변",
       "kind": "거리",
-      "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063"
+      "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063",
+      "lat": 37.7725,
+      "lng": 128.9475
     },
     {
       "region": "강릉",
       "name": "주문진항",
       "desc": "수산시장과 등대가 있는 동해 항구",
       "kind": "항구",
-      "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063"
+      "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063",
+      "lat": 37.8925,
+      "lng": 128.8288
     }
   ]
 }
