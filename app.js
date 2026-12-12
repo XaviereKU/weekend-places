@@ -73,6 +73,8 @@ function focusPlace(index) {
 
 function updateMap(region, places) {
   if (!map) return [];
+  // 지역을 바꿀 때는 애니메이션 없이 바로 옮긴다.
+  // (Leaflet 은 확대 애니메이션이 진행 중이면 새 이동 요청을 무시해서, 빠르게 지역을 바꾸면 지도가 안 움직임)
   markerLayer.clearLayers();
   const markers = places.map((p, i) => {
     if (typeof p.lat !== "number" || typeof p.lng !== "number") return null;
@@ -88,9 +90,9 @@ function updateMap(region, places) {
 
   const points = markers.filter(Boolean).map((m) => m.getLatLng());
   if (points.length) {
-    map.fitBounds(L.latLngBounds(points), { padding: [40, 40], maxZoom: 13 });
+    map.fitBounds(L.latLngBounds(points), { padding: [40, 40], maxZoom: 13, animate: false });
   } else {
-    map.setView(REGION_CENTER[region] || KOREA_CENTER, REGION_CENTER[region] ? 10 : 7);
+    map.setView(REGION_CENTER[region] || KOREA_CENTER, REGION_CENTER[region] ? 10 : 7, { animate: false });
   }
   return markers;
 }
