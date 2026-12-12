@@ -52,6 +52,30 @@ function pinIcon(num) {
   });
 }
 
+// 위키미디어 썸네일 주소에서 원본 파일 페이지(저작자·라이선스 안내) 주소를 만든다
+// (위키미디어 공용 파일과 한국어 위키백과에만 올라간 파일 둘 다)
+function creditPage(url) {
+  const m = /\/wikipedia\/(commons|ko)\/thumb\/[0-9a-f]\/[0-9a-f]{2}\/([^/]+)\//.exec(url || "");
+  if (!m) return null;
+  return m[1] === "commons"
+    ? `https://commons.wikimedia.org/wiki/File:${m[2]}`
+    : `https://ko.wikipedia.org/wiki/파일:${m[2]}`;
+}
+
+function placeImage(p) {
+  const figure = el("figure", { className: "photo" });
+  const img = el("img", { src: p.image, alt: `${p.name} 사진`, loading: "lazy", decoding: "async" });
+  img.addEventListener("error", () => figure.remove()); // 사진이 안 열리면 자리를 비우지 않고 뺀다
+  figure.append(img);
+  const credit = creditPage(p.image);
+  if (credit) {
+    const a = el("a", { href: credit, target: "_blank", rel: "noopener noreferrer", className: "credit" }, "사진 출처");
+    a.addEventListener("click", (e) => e.stopPropagation());
+    figure.append(a);
+  }
+  return figure;
+}
+
 function popupContent(p) {
   const box = el("div", { className: "popup" });
   box.append(el("strong", {}, p.name), el("span", {}, p.desc));
@@ -132,6 +156,7 @@ function showRegion(region) {
     const tags = el("div", { className: "tags" });
     tags.append(el("span", { className: "kind" }, p.kind));
     if (p.indoor === true) tags.append(el("span", { className: "kind indoor" }, "실내"));
+    if (p.image) card.append(placeImage(p));
     card.append(tags, head, el("p", {}, p.desc), link);
 
     card.addEventListener("click", () => focusPlace(i));

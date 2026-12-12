@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t">
+  <title id="t">우도 임시 그림: 에메랄드빛 바다 위 초록 섬과 하얀 등대</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfdbfe"/>
+      <stop offset="1" stop-color="#eff6ff"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 하늘과 해 -->
+  <rect width="640" height="230" fill="url(#sky)"/>
+  <circle cx="520" cy="80" r="34" fill="#fde68a"/>
+  <path d="M90 70 q20 -18 40 0 q18 -10 30 6 h-70z" fill="#ffffff"/>
+  <path d="M300 50 q16 -14 32 0 q14 -8 24 5 h-56z" fill="#ffffff"/>
+
+  <!-- 바다 -->
+  <rect y="215" width="640" height="185" fill="url(#sea)"/>
+
+  <!-- 섬: 소머리오름 모양의 초록 언덕 -->
+  <path d="M120 232 C170 150 260 120 340 140 C410 156 470 190 520 232 Z" fill="#16a34a"/>
+  <path d="M180 232 C230 182 300 170 360 182 C410 192 450 210 480 232 Z" fill="#22c55e"/>
+  <!-- 하얀 모래 해변 -->
+  <path d="M110 232 H530 C500 244 160 244 110 232 Z" fill="#fef9c3"/>
+
+  <!-- 등대 -->
+  <rect x="318" y="112" width="18" height="40" fill="#ffffff" stroke="#1e40af" stroke-width="2"/>
+  <rect x="314" y="104" width="26" height="10" fill="#1e40af"/>
+  <circle cx="327" cy="100" r="5" fill="#fde68a"/>
+
+  <!-- 물결 -->
+  <g fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity=".7">
+    <path d="M60 290 q15 -8 30 0 t30 0"/>
+    <path d="M400 320 q15 -8 30 0 t30 0"/>
+    <path d="M220 360 q15 -8 30 0 t30 0"/>
+  </g>
+
+  <!-- 배 -->
+  <path d="M470 300 h90 l-14 18 h-62 z" fill="#ffffff" stroke="#1e40af" stroke-width="2"/>
+  <rect x="500" y="282" width="26" height="18" fill="#2563eb"/>
+</svg>
