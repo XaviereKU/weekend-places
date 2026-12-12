@@ -14,7 +14,8 @@
       "kind": "궁궐",
       "source": "https://mediahub.seoul.go.kr/archives/2013628",
       "lat": 37.5796,
-      "lng": 126.977
+      "lng": 126.977,
+      "indoor": false
     },
     {
       "region": "서울",
@@ -23,7 +24,8 @@
       "kind": "궁궐",
       "source": "https://www.ivisitkorea.com/seoul-itinerary/",
       "lat": 37.5794,
-      "lng": 126.991
+      "lng": 126.991,
+      "indoor": false
     },
     {
       "region": "서울",
@@ -32,7 +34,8 @@
       "kind": "마을",
       "source": "https://mediahub.seoul.go.kr/archives/2013402",
       "lat": 37.5826,
-      "lng": 126.9831
+      "lng": 126.9831,
+      "indoor": false
     },
     {
       "region": "서울",
@@ -41,7 +44,8 @@
       "kind": "전망대",
       "source": "https://kr.trip.com/blog/seoul-15-attractions-guide",
       "lat": 37.5512,
-      "lng": 126.9882
+      "lng": 126.9882,
+      "indoor": false
     },
     {
       "region": "서울",
@@ -50,7 +54,8 @@
       "kind": "박물관",
       "source": "https://www.seoul.go.kr/story/seoulhistory/pc.html",
       "lat": 37.5239,
-      "lng": 126.9803
+      "lng": 126.9803,
+      "indoor": true
     },
     {
       "region": "서울",
@@ -59,7 +64,8 @@
       "kind": "산",
       "source": "https://www.excursionmania.com/ko/attractions/47/217",
       "lat": 37.6588,
-      "lng": 126.9779
+      "lng": 126.9779,
+      "indoor": false
     },
     {
       "region": "부산",
@@ -68,7 +74,8 @@
       "kind": "바다",
       "source": "https://www.wikitree.co.kr/articles/393423",
       "lat": 35.1587,
-      "lng": 129.1604
+      "lng": 129.1604,
+      "indoor": false
     },
     {
       "region": "부산",
@@ -77,7 +84,8 @@
       "kind": "바다",
       "source": "https://www.haniseoul.com/ko/guides/korea/3-days-in-busan",
       "lat": 35.1532,
-      "lng": 129.1186
+      "lng": 129.1186,
+      "indoor": false
     },
     {
       "region": "부산",
@@ -86,7 +94,8 @@
       "kind": "해안",
       "source": "https://www.wikitree.co.kr/articles/393423",
       "lat": 35.0532,
-      "lng": 129.0873
+      "lng": 129.0873,
+      "indoor": false
     },
     {
       "region": "부산",
@@ -95,7 +104,8 @@
       "kind": "마을",
       "source": "https://www.wikitree.co.kr/articles/393423",
       "lat": 35.0975,
-      "lng": 129.0106
+      "lng": 129.0106,
+      "indoor": false
     },
     {
       "region": "부산",
@@ -104,7 +114,8 @@
       "kind": "사찰",
       "source": "https://www.reportera.co.kr/travel/haedong-yonggungsa-temple-busan/",
       "lat": 35.1883,
-      "lng": 129.2233
+      "lng": 129.2233,
+      "indoor": false
     },
     {
       "region": "부산",
@@ -113,7 +124,8 @@
       "kind": "시장",
       "source": "https://www.wikitree.co.kr/articles/393423",
       "lat": 35.0967,
-      "lng": 129.0305
+      "lng": 129.0305,
+      "indoor": false
     },
     {
       "region": "강릉",
@@ -122,7 +134,8 @@
       "kind": "누각",
       "source": "https://m.seoul.co.kr/news/2015/04/30/20150430026004",
       "lat": 37.7955,
-      "lng": 128.8966
+      "lng": 128.8966,
+      "indoor": false
     },
     {
       "region": "강릉",
@@ -131,7 +144,8 @@
       "kind": "바다",
       "source": "https://m.seoul.co.kr/news/2015/04/30/20150430026004",
       "lat": 37.6915,
-      "lng": 129.0342
+      "lng": 129.0342,
+      "indoor": false
     },
     {
       "region": "강릉",
@@ -140,7 +154,8 @@
       "kind": "고택",
       "source": "https://m.seoul.co.kr/news/2015/04/30/20150430026004",
       "lat": 37.7792,
-      "lng": 128.8787
+      "lng": 128.8787,
+      "indoor": false
     },
     {
       "region": "강릉",
@@ -149,7 +164,8 @@
       "kind": "거리",
       "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063",
       "lat": 37.7725,
-      "lng": 128.9475
+      "lng": 128.9475,
+      "indoor": false
     },
     {
       "region": "강릉",
@@ -158,7 +174,8 @@
       "kind": "항구",
       "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063",
       "lat": 37.8925,
-      "lng": 128.8288
+      "lng": 128.8288,
+      "indoor": false
     },
     {
       "region": "경주",
@@ -167,7 +184,8 @@
       "kind": "사찰",
       "source": "https://www.korea.kr/news/reporterView.do?newsId=148973020",
       "lat": 35.79,
-      "lng": 129.332
+      "lng": 129.332,
+      "indoor": false
     },
     {
       "region": "경주",
@@ -176,7 +194,8 @@
       "kind": "석굴",
       "source": "https://www.korea.kr/news/reporterView.do?newsId=148973020",
       "lat": 35.795,
-      "lng": 129.349
+      "lng": 129.349,
+      "indoor": false
     },
     {
       "region": "경주",
@@ -185,7 +204,8 @@
       "kind": "고분",
       "source": "https://kr.trip.com/blog/gyeongju-guide/",
       "lat": 35.8381,
-      "lng": 129.2113
+      "lng": 129.2113,
+      "indoor": false
     },
     {
       "region": "경주",
@@ -194,7 +214,8 @@
       "kind": "유적",
       "source": "https://kr.trip.com/blog/gyeongju-guide/",
       "lat": 35.8347,
-      "lng": 129.219
+      "lng": 129.219,
+      "indoor": false
     },
     {
       "region": "경주",
@@ -203,7 +224,8 @@
       "kind": "유적",
       "source": "https://www.gyeongju.go.kr/webzine/GJstory/vol163/html/post/4206.html",
       "lat": 35.8346,
-      "lng": 129.2266
+      "lng": 129.2266,
+      "indoor": false
     },
     {
       "region": "경주",
@@ -212,7 +234,8 @@
       "kind": "박물관",
       "source": "https://dh.aks.ac.kr/Edu/wiki/index.php/%EA%B0%99%EC%9D%B4_%EA%B2%BD%EC%A3%BC%EC%97%90_%EC%97%AC%ED%96%89_%EA%B0%91%EC%8B%9C%EB%8B%A4",
       "lat": 35.8292,
-      "lng": 129.228
+      "lng": 129.228,
+      "indoor": true
     },
     {
       "region": "경주",
@@ -221,7 +244,8 @@
       "kind": "마을",
       "source": "https://www.gyeongju.go.kr/webzine/GJstory/vol151/html/sub1-3.html",
       "lat": 35.9976,
-      "lng": 129.2577
+      "lng": 129.2577,
+      "indoor": false
     },
     {
       "region": "경주",
@@ -230,7 +254,8 @@
       "kind": "마을",
       "source": "https://gyeongju.go.kr/gyochon/page.do?mnu_uid=2987",
       "lat": 35.8296,
-      "lng": 129.2147
+      "lng": 129.2147,
+      "indoor": false
     },
     {
       "region": "경주",
@@ -239,7 +264,8 @@
       "kind": "호수",
       "source": "https://m.seoul.co.kr/news/2022/03/24/20220324016001",
       "lat": 35.843,
-      "lng": 129.286
+      "lng": 129.286,
+      "indoor": false
     },
     {
       "region": "제주",
@@ -248,7 +274,8 @@
       "kind": "산",
       "source": "https://www.twig24.com/news/travel-news/2025/01/20/20250120500203",
       "lat": 33.3617,
-      "lng": 126.5292
+      "lng": 126.5292,
+      "indoor": false
     },
     {
       "region": "제주",
@@ -257,7 +284,8 @@
       "kind": "산",
       "source": "https://www.twig24.com/news/travel-news/2025/01/20/20250120500203",
       "lat": 33.458,
-      "lng": 126.9425
+      "lng": 126.9425,
+      "indoor": false
     },
     {
       "region": "제주",
@@ -266,7 +294,8 @@
       "kind": "섬",
       "source": "https://www.twig24.com/news/travel-news/2025/01/20/20250120500203",
       "lat": 33.506,
-      "lng": 126.953
+      "lng": 126.953,
+      "indoor": false
     },
     {
       "region": "제주",
@@ -275,7 +304,8 @@
       "kind": "해안",
       "source": "https://view.nate.com/travel/view/161333/",
       "lat": 33.424,
-      "lng": 126.931
+      "lng": 126.931,
+      "indoor": false
     },
     {
       "region": "제주",
@@ -284,7 +314,8 @@
       "kind": "숲",
       "source": "https://www.twig24.com/news/travel-news/2025/01/20/20250120500203",
       "lat": 33.4868,
-      "lng": 126.8079
+      "lng": 126.8079,
+      "indoor": false
     },
     {
       "region": "제주",
@@ -293,7 +324,8 @@
       "kind": "폭포",
       "source": "https://www.jeju.com/blog/spots-jeju-attractions-by-region",
       "lat": 33.247,
-      "lng": 126.5545
+      "lng": 126.5545,
+      "indoor": false
     },
     {
       "region": "제주",
@@ -302,7 +334,8 @@
       "kind": "바다",
       "source": "https://www.jeju.com/blog/spots-jeju-attractions-by-region",
       "lat": 33.394,
-      "lng": 126.2397
+      "lng": 126.2397,
+      "indoor": false
     },
     {
       "region": "제주",
@@ -311,7 +344,8 @@
       "kind": "박물관",
       "source": "https://www.jeju.com/blog/spots-jeju-attractions-by-region",
       "lat": 33.5131,
-      "lng": 126.5487
+      "lng": 126.5487,
+      "indoor": true
     }
   ]
 }
