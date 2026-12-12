@@ -15,7 +15,8 @@
       "source": "https://mediahub.seoul.go.kr/archives/2013628",
       "lat": 37.5796,
       "lng": 126.977,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg/500px-%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg/500px-%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg",
+      "indoor": false
     },
     {
       "region": "서울",
@@ -25,7 +26,8 @@
       "source": "https://www.ivisitkorea.com/seoul-itinerary/",
       "lat": 37.5794,
       "lng": 126.991,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_%282012%29.jpg/500px-%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_%282012%29.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_%282012%29.jpg/500px-%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_%282012%29.jpg",
+      "indoor": false
     },
     {
       "region": "서울",
@@ -35,7 +37,8 @@
       "source": "https://mediahub.seoul.go.kr/archives/2013402",
       "lat": 37.5826,
       "lng": 126.9831,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Bukchon_Hanok_Village_%EB%B6%81%EC%B4%8C_%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84_October_1_2020_15.jpg/500px-Bukchon_Hanok_Village_%EB%B6%81%EC%B4%8C_%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84_October_1_2020_15.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Bukchon_Hanok_Village_%EB%B6%81%EC%B4%8C_%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84_October_1_2020_15.jpg/500px-Bukchon_Hanok_Village_%EB%B6%81%EC%B4%8C_%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84_October_1_2020_15.jpg",
+      "indoor": false
     },
     {
       "region": "서울",
@@ -45,7 +48,8 @@
       "source": "https://kr.trip.com/blog/seoul-15-attractions-guide",
       "lat": 37.5512,
       "lng": 126.9882,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Seoul_Tower_%284394893276%29.jpg/500px-Seoul_Tower_%284394893276%29.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Seoul_Tower_%284394893276%29.jpg/500px-Seoul_Tower_%284394893276%29.jpg",
+      "indoor": false
     },
     {
       "region": "서울",
@@ -55,7 +59,8 @@
       "source": "https://www.seoul.go.kr/story/seoulhistory/pc.html",
       "lat": 37.5239,
       "lng": 126.9803,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/National_Museum_of_Korea%2C_Seoul_%282%29_%2840236586235%29.jpg/500px-National_Museum_of_Korea%2C_Seoul_%282%29_%2840236586235%29.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/National_Museum_of_Korea%2C_Seoul_%282%29_%2840236586235%29.jpg/500px-National_Museum_of_Korea%2C_Seoul_%282%29_%2840236586235%29.jpg",
+      "indoor": true
     },
     {
       "region": "서울",
@@ -65,7 +70,8 @@
       "source": "https://www.excursionmania.com/ko/attractions/47/217",
       "lat": 37.6588,
       "lng": 126.9779,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Insoo_peak.jpg/500px-Insoo_peak.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Insoo_peak.jpg/500px-Insoo_peak.jpg",
+      "indoor": false
     },
     {
       "region": "부산",
@@ -75,7 +81,8 @@
       "source": "https://www.wikitree.co.kr/articles/393423",
       "lat": 35.1587,
       "lng": 129.1604,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Haeundae_Beach_in_Busan.jpg/500px-Haeundae_Beach_in_Busan.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Haeundae_Beach_in_Busan.jpg/500px-Haeundae_Beach_in_Busan.jpg",
+      "indoor": false
     },
     {
       "region": "부산",
@@ -85,7 +92,8 @@
       "source": "https://www.haniseoul.com/ko/guides/korea/3-days-in-busan",
       "lat": 35.1532,
       "lng": 129.1186,
-      "image": "https://thumb.wikimedia.org/wikipedia/ko/thumb/b/b9/P080713002.jpg/500px-P080713002.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/ko/thumb/b/b9/P080713002.jpg/500px-P080713002.jpg",
+      "indoor": false
     },
     {
       "region": "부산",
@@ -95,7 +103,8 @@
       "source": "https://www.wikitree.co.kr/articles/393423",
       "lat": 35.0532,
       "lng": 129.0873,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Korea-Busan-Taejongdae-03.jpg/500px-Korea-Busan-Taejongdae-03.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Korea-Busan-Taejongdae-03.jpg/500px-Korea-Busan-Taejongdae-03.jpg",
+      "indoor": false
     },
     {
       "region": "부산",
@@ -105,7 +114,8 @@
       "source": "https://www.wikitree.co.kr/articles/393423",
       "lat": 35.0975,
       "lng": 129.0106,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Gamcheon_Colored_Houses%2C_Busan%2C_Korea.jpg/500px-Gamcheon_Colored_Houses%2C_Busan%2C_Korea.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Gamcheon_Colored_Houses%2C_Busan%2C_Korea.jpg/500px-Gamcheon_Colored_Houses%2C_Busan%2C_Korea.jpg",
+      "indoor": false
     },
     {
       "region": "부산",
@@ -115,7 +125,8 @@
       "source": "https://www.reportera.co.kr/travel/haedong-yonggungsa-temple-busan/",
       "lat": 35.1883,
       "lng": 129.2233,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/%ED%95%B4%EB%8F%99%EC%9A%A9%EA%B6%81%EC%82%AC_%EC%82%AC%EC%B0%B0_%EC%A0%84%EA%B2%BD.jpg/500px-%ED%95%B4%EB%8F%99%EC%9A%A9%EA%B6%81%EC%82%AC_%EC%82%AC%EC%B0%B0_%EC%A0%84%EA%B2%BD.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/%ED%95%B4%EB%8F%99%EC%9A%A9%EA%B6%81%EC%82%AC_%EC%82%AC%EC%B0%B0_%EC%A0%84%EA%B2%BD.jpg/500px-%ED%95%B4%EB%8F%99%EC%9A%A9%EA%B6%81%EC%82%AC_%EC%82%AC%EC%B0%B0_%EC%A0%84%EA%B2%BD.jpg",
+      "indoor": false
     },
     {
       "region": "부산",
@@ -125,7 +136,8 @@
       "source": "https://www.wikitree.co.kr/articles/393423",
       "lat": 35.0967,
       "lng": 129.0305,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Jagalchi_Market_20200523_019.jpg/500px-Jagalchi_Market_20200523_019.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Jagalchi_Market_20200523_019.jpg/500px-Jagalchi_Market_20200523_019.jpg",
+      "indoor": false
     },
     {
       "region": "강릉",
@@ -135,7 +147,8 @@
       "source": "https://m.seoul.co.kr/news/2015/04/30/20150430026004",
       "lat": 37.7955,
       "lng": 128.8966,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Gyeongpodae_Pavilion_Gangneung.JPG/500px-Gyeongpodae_Pavilion_Gangneung.JPG"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Gyeongpodae_Pavilion_Gangneung.JPG/500px-Gyeongpodae_Pavilion_Gangneung.JPG",
+      "indoor": false
     },
     {
       "region": "강릉",
@@ -145,7 +158,8 @@
       "source": "https://m.seoul.co.kr/news/2015/04/30/20150430026004",
       "lat": 37.6915,
       "lng": 129.0342,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Jeongdongjin_Station_20160804_145225.jpg/500px-Jeongdongjin_Station_20160804_145225.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Jeongdongjin_Station_20160804_145225.jpg/500px-Jeongdongjin_Station_20160804_145225.jpg",
+      "indoor": false
     },
     {
       "region": "강릉",
@@ -155,7 +169,8 @@
       "source": "https://m.seoul.co.kr/news/2015/04/30/20150430026004",
       "lat": 37.7792,
       "lng": 128.8787,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Ojukheon_sarangchae.jpg/500px-Ojukheon_sarangchae.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Ojukheon_sarangchae.jpg/500px-Ojukheon_sarangchae.jpg",
+      "indoor": false
     },
     {
       "region": "강릉",
@@ -165,7 +180,8 @@
       "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063",
       "lat": 37.7725,
       "lng": 128.9475,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/%EC%95%88%EB%AA%A9%ED%95%B4%EB%B3%80%2C_AM_%EB%A3%A8%ED%94%84%ED%83%91%EC%97%90%EC%84%9C_%EB%B3%B8_%ED%92%8D%EA%B2%BD.jpg/500px-%EC%95%88%EB%AA%A9%ED%95%B4%EB%B3%80%2C_AM_%EB%A3%A8%ED%94%84%ED%83%91%EC%97%90%EC%84%9C_%EB%B3%B8_%ED%92%8D%EA%B2%BD.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/%EC%95%88%EB%AA%A9%ED%95%B4%EB%B3%80%2C_AM_%EB%A3%A8%ED%94%84%ED%83%91%EC%97%90%EC%84%9C_%EB%B3%B8_%ED%92%8D%EA%B2%BD.jpg/500px-%EC%95%88%EB%AA%A9%ED%95%B4%EB%B3%80%2C_AM_%EB%A3%A8%ED%94%84%ED%83%91%EC%97%90%EC%84%9C_%EB%B3%B8_%ED%92%8D%EA%B2%BD.jpg",
+      "indoor": false
     },
     {
       "region": "강릉",
@@ -175,7 +191,8 @@
       "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063",
       "lat": 37.8925,
       "lng": 128.8288,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Jumunjin_Harbor_20220501_003.jpg/500px-Jumunjin_Harbor_20220501_003.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Jumunjin_Harbor_20220501_003.jpg/500px-Jumunjin_Harbor_20220501_003.jpg",
+      "indoor": false
     },
     {
       "region": "경주",
@@ -185,7 +202,8 @@
       "source": "https://www.korea.kr/news/reporterView.do?newsId=148973020",
       "lat": 35.79,
       "lng": 129.332,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Lotus_Flower_Bridge_and_Seven_Treasure_Bridge_at_Bulguksa_in_Gyeongju%2C_Korea.jpg/500px-Lotus_Flower_Bridge_and_Seven_Treasure_Bridge_at_Bulguksa_in_Gyeongju%2C_Korea.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Lotus_Flower_Bridge_and_Seven_Treasure_Bridge_at_Bulguksa_in_Gyeongju%2C_Korea.jpg/500px-Lotus_Flower_Bridge_and_Seven_Treasure_Bridge_at_Bulguksa_in_Gyeongju%2C_Korea.jpg",
+      "indoor": false
     },
     {
       "region": "경주",
@@ -195,7 +213,8 @@
       "source": "https://www.korea.kr/news/reporterView.do?newsId=148973020",
       "lat": 35.795,
       "lng": 129.349,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Front_view_of_Seokguram_from_front_chamber.jpg/500px-Front_view_of_Seokguram_from_front_chamber.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Front_view_of_Seokguram_from_front_chamber.jpg/500px-Front_view_of_Seokguram_from_front_chamber.jpg",
+      "indoor": false
     },
     {
       "region": "경주",
@@ -205,7 +224,8 @@
       "source": "https://kr.trip.com/blog/gyeongju-guide/",
       "lat": 35.8381,
       "lng": 129.2113,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/%EB%8C%80%EB%A6%89%EC%9B%90.jpg/500px-%EB%8C%80%EB%A6%89%EC%9B%90.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/%EB%8C%80%EB%A6%89%EC%9B%90.jpg/500px-%EB%8C%80%EB%A6%89%EC%9B%90.jpg",
+      "indoor": false
     },
     {
       "region": "경주",
@@ -215,7 +235,8 @@
       "source": "https://kr.trip.com/blog/gyeongju-guide/",
       "lat": 35.8347,
       "lng": 129.219,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Cheomseongdae-1.jpg/500px-Cheomseongdae-1.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Cheomseongdae-1.jpg/500px-Cheomseongdae-1.jpg",
+      "indoor": false
     },
     {
       "region": "경주",
@@ -225,7 +246,8 @@
       "source": "https://www.gyeongju.go.kr/webzine/GJstory/vol163/html/post/4206.html",
       "lat": 35.8346,
       "lng": 129.2266,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/%EB%8F%99%EA%B6%81%EA%B3%BC_%EC%9B%94%EC%A7%80.jpg/500px-%EB%8F%99%EA%B6%81%EA%B3%BC_%EC%9B%94%EC%A7%80.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/%EB%8F%99%EA%B6%81%EA%B3%BC_%EC%9B%94%EC%A7%80.jpg/500px-%EB%8F%99%EA%B6%81%EA%B3%BC_%EC%9B%94%EC%A7%80.jpg",
+      "indoor": false
     },
     {
       "region": "경주",
@@ -235,7 +257,8 @@
       "source": "https://dh.aks.ac.kr/Edu/wiki/index.php/%EA%B0%99%EC%9D%B4_%EA%B2%BD%EC%A3%BC%EC%97%90_%EC%97%AC%ED%96%89_%EA%B0%91%EC%8B%9C%EB%8B%A4",
       "lat": 35.8292,
       "lng": 129.228,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Korea-Gyeongju.National.Museum-02.jpg/500px-Korea-Gyeongju.National.Museum-02.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Korea-Gyeongju.National.Museum-02.jpg/500px-Korea-Gyeongju.National.Museum-02.jpg",
+      "indoor": true
     },
     {
       "region": "경주",
@@ -245,7 +268,8 @@
       "source": "https://www.gyeongju.go.kr/webzine/GJstory/vol151/html/sub1-3.html",
       "lat": 35.9976,
       "lng": 129.2577,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Yangdong_Village_20240113_047.jpg/500px-Yangdong_Village_20240113_047.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Yangdong_Village_20240113_047.jpg/500px-Yangdong_Village_20240113_047.jpg",
+      "indoor": false
     },
     {
       "region": "경주",
@@ -255,7 +279,8 @@
       "source": "https://gyeongju.go.kr/gyochon/page.do?mnu_uid=2987",
       "lat": 35.8296,
       "lng": 129.2147,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/%EA%B5%90%EC%B4%8C%EB%A7%88%EC%9D%843.jpg/500px-%EA%B5%90%EC%B4%8C%EB%A7%88%EC%9D%843.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/%EA%B5%90%EC%B4%8C%EB%A7%88%EC%9D%843.jpg/500px-%EA%B5%90%EC%B4%8C%EB%A7%88%EC%9D%843.jpg",
+      "indoor": false
     },
     {
       "region": "경주",
@@ -265,7 +290,8 @@
       "source": "https://m.seoul.co.kr/news/2022/03/24/20220324016001",
       "lat": 35.843,
       "lng": 129.286,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/View_of_Gyeongju-Korea-01.jpg/500px-View_of_Gyeongju-Korea-01.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/View_of_Gyeongju-Korea-01.jpg/500px-View_of_Gyeongju-Korea-01.jpg",
+      "indoor": false
     },
     {
       "region": "제주",
@@ -275,7 +301,8 @@
       "source": "https://www.twig24.com/news/travel-news/2025/01/20/20250120500203",
       "lat": 33.3617,
       "lng": 126.5292,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/KOCIS_Halla_Mountain_in_Jeju-do_%286387785543%29.jpg/500px-KOCIS_Halla_Mountain_in_Jeju-do_%286387785543%29.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/KOCIS_Halla_Mountain_in_Jeju-do_%286387785543%29.jpg/500px-KOCIS_Halla_Mountain_in_Jeju-do_%286387785543%29.jpg",
+      "indoor": false
     },
     {
       "region": "제주",
@@ -285,7 +312,8 @@
       "source": "https://www.twig24.com/news/travel-news/2025/01/20/20250120500203",
       "lat": 33.458,
       "lng": 126.9425,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EB%B4%89_%EC%B2%9C%EC%97%B0%EB%B3%B4%ED%98%B8%EA%B5%AC%EC%97%AD_2019%EB%85%84_%EC%B4%AC%EC%98%81%28%EC%B6%9C%EC%B2%98_%EB%AC%B8%ED%99%94%EC%9E%AC%EC%B2%AD_%EB%8C%80%EB%B3%80%EC%9D%B8%EC%8B%A4%29.jpg/500px-%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EB%B4%89_%EC%B2%9C%EC%97%B0%EB%B3%B4%ED%98%B8%EA%B5%AC%EC%97%AD_2019%EB%85%84_%EC%B4%AC%EC%98%81%28%EC%B6%9C%EC%B2%98_%EB%AC%B8%ED%99%94%EC%9E%AC%EC%B2%AD_%EB%8C%80%EB%B3%80%EC%9D%B8%EC%8B%A4%29.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EB%B4%89_%EC%B2%9C%EC%97%B0%EB%B3%B4%ED%98%B8%EA%B5%AC%EC%97%AD_2019%EB%85%84_%EC%B4%AC%EC%98%81%28%EC%B6%9C%EC%B2%98_%EB%AC%B8%ED%99%94%EC%9E%AC%EC%B2%AD_%EB%8C%80%EB%B3%80%EC%9D%B8%EC%8B%A4%29.jpg/500px-%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EB%B4%89_%EC%B2%9C%EC%97%B0%EB%B3%B4%ED%98%B8%EA%B5%AC%EC%97%AD_2019%EB%85%84_%EC%B4%AC%EC%98%81%28%EC%B6%9C%EC%B2%98_%EB%AC%B8%ED%99%94%EC%9E%AC%EC%B2%AD_%EB%8C%80%EB%B3%80%EC%9D%B8%EC%8B%A4%29.jpg",
+      "indoor": false
     },
     {
       "region": "제주",
@@ -295,7 +323,8 @@
       "source": "https://www.twig24.com/news/travel-news/2025/01/20/20250120500203",
       "lat": 33.506,
       "lng": 126.953,
-      "image": "images/udo.svg"
+      "image": "images/udo.svg",
+      "indoor": false
     },
     {
       "region": "제주",
@@ -305,7 +334,8 @@
       "source": "https://view.nate.com/travel/view/161333/",
       "lat": 33.424,
       "lng": 126.931,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/%EC%A0%9C%EC%A3%BC%EB%8F%84_%EC%84%AD%EC%A7%80%EC%BD%94%EC%A7%80.jpeg/500px-%EC%A0%9C%EC%A3%BC%EB%8F%84_%EC%84%AD%EC%A7%80%EC%BD%94%EC%A7%80.jpeg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/%EC%A0%9C%EC%A3%BC%EB%8F%84_%EC%84%AD%EC%A7%80%EC%BD%94%EC%A7%80.jpeg/500px-%EC%A0%9C%EC%A3%BC%EB%8F%84_%EC%84%AD%EC%A7%80%EC%BD%94%EC%A7%80.jpeg",
+      "indoor": false
     },
     {
       "region": "제주",
@@ -315,7 +345,8 @@
       "source": "https://www.twig24.com/news/travel-news/2025/01/20/20250120500203",
       "lat": 33.4868,
       "lng": 126.8079,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Bijarim_Forest.jpg/500px-Bijarim_Forest.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Bijarim_Forest.jpg/500px-Bijarim_Forest.jpg",
+      "indoor": false
     },
     {
       "region": "제주",
@@ -325,7 +356,8 @@
       "source": "https://www.jeju.com/blog/spots-jeju-attractions-by-region",
       "lat": 33.247,
       "lng": 126.5545,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Korea-Jeju-Cheonjiyeon_Waterfall-01.jpg/500px-Korea-Jeju-Cheonjiyeon_Waterfall-01.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Korea-Jeju-Cheonjiyeon_Waterfall-01.jpg/500px-Korea-Jeju-Cheonjiyeon_Waterfall-01.jpg",
+      "indoor": false
     },
     {
       "region": "제주",
@@ -335,7 +367,8 @@
       "source": "https://www.jeju.com/blog/spots-jeju-attractions-by-region",
       "lat": 33.394,
       "lng": 126.2397,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hyeopjae.jpg/500px-Hyeopjae.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hyeopjae.jpg/500px-Hyeopjae.jpg",
+      "indoor": false
     },
     {
       "region": "제주",
@@ -345,7 +378,8 @@
       "source": "https://www.jeju.com/blog/spots-jeju-attractions-by-region",
       "lat": 33.5131,
       "lng": 126.5487,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Jeju_Island_20141129_10_%2815926202611%29.jpg/500px-Jeju_Island_20141129_10_%2815926202611%29.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Jeju_Island_20141129_10_%2815926202611%29.jpg/500px-Jeju_Island_20141129_10_%2815926202611%29.jpg",
+      "indoor": true
     }
   ]
 }

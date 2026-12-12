@@ -2,6 +2,7 @@ const regionsEl = document.getElementById("regions");
 const cardsEl = document.getElementById("cards");
 const countEl = document.getElementById("count");
 const mapEl = document.getElementById("map");
+const indoorBtn = document.getElementById("indoor-only");
 
 // 장소가 아직 없는 지역에서 지도를 맞출 중심점
 const REGION_CENTER = {
@@ -16,6 +17,8 @@ let data = { regions: [], places: [] };
 let map = null;
 let markerLayer = null;
 let entries = []; // { card, marker } 쌍: 카드와 마커를 함께 강조하기 위함
+let currentRegion = null;
+let indoorOnly = false; // '실내만' 버튼: 비 오는 날 실내 장소만 보기
 
 function el(tag, attrs = {}, text) {
   const node = document.createElement(tag);
@@ -126,26 +129,35 @@ function showRegion(region) {
     btn.setAttribute("aria-pressed", String(btn.dataset.region === region));
   }
 
-  const places = data.places.filter((p) => p.region === region);
+  currentRegion = region;
+  const places = data.places.filter((p) => p.region === region && (!indoorOnly || p.indoor === true));
   const markers = updateMap(region, places);
   cardsEl.replaceChildren();
   entries = [];
 
   if (places.length === 0) {
     countEl.textContent = "";
-    cardsEl.append(el("p", { className: "empty" }, `${region} 장소는 아직 준비 중이에요.`));
+    const message = indoorOnly
+      ? `${region}에는 아직 실내 장소가 없어요. '실내만'을 끄면 모든 장소를 볼 수 있어요.`
+      : `${region} 장소는 아직 준비 중이에요.`;
+    cardsEl.append(el("p", { className: "empty" }, message));
     return;
   }
 
-  countEl.textContent = `${region}에서 갈 만한 곳 ${places.length}곳`;
+  countEl.textContent = indoorOnly
+    ? `${region}에서 비 와도 갈 만한 실내 장소 ${places.length}곳`
+    : `${region}에서 갈 만한 곳 ${places.length}곳`;
   places.forEach((p, i) => {
     const card = el("article", { className: "card", tabIndex: 0 });
     const head = el("div", { className: "card-head" });
     head.append(el("span", { className: "num" }, String(i + 1)), el("h2", {}, p.name));
     const link = el("a", { href: p.source, target: "_blank", rel: "noopener noreferrer" }, "참고 자료 보기 →");
     link.addEventListener("click", (e) => e.stopPropagation());
+    const tags = el("div", { className: "tags" });
+    tags.append(el("span", { className: "kind" }, p.kind));
+    if (p.indoor === true) tags.append(el("span", { className: "kind indoor" }, "실내"));
     if (p.image) card.append(placeImage(p));
-    card.append(el("span", { className: "kind" }, p.kind), head, el("p", {}, p.desc), link);
+    card.append(tags, head, el("p", {}, p.desc), link);
 
     card.addEventListener("click", () => focusPlace(i));
     card.addEventListener("keydown", (e) => {
@@ -178,6 +190,12 @@ async function init() {
     btn.addEventListener("click", () => showRegion(region));
     regionsEl.append(btn);
   }
+  indoorBtn.addEventListener("click", () => {
+    indoorOnly = !indoorOnly;
+    indoorBtn.setAttribute("aria-pressed", String(indoorOnly));
+    if (currentRegion) showRegion(currentRegion);
+  });
+
   if (data.regions.length) showRegion(data.regions[0]);
 }
 
