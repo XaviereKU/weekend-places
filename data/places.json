@@ -240,6 +240,78 @@
       "source": "https://m.seoul.co.kr/news/2022/03/24/20220324016001",
       "lat": 35.843,
       "lng": 129.286
+    },
+    {
+      "region": "제주",
+      "name": "한라산",
+      "desc": "백록담을 품은 세계자연유산 명산",
+      "kind": "산",
+      "source": "https://www.twig24.com/news/travel-news/2025/01/20/20250120500203",
+      "lat": 33.3617,
+      "lng": 126.5292
+    },
+    {
+      "region": "제주",
+      "name": "성산일출봉",
+      "desc": "분화구 위로 해가 뜨는 일출 명소",
+      "kind": "산",
+      "source": "https://www.twig24.com/news/travel-news/2025/01/20/20250120500203",
+      "lat": 33.458,
+      "lng": 126.9425
+    },
+    {
+      "region": "제주",
+      "name": "우도",
+      "desc": "배로 15분, 성산 앞바다의 작은 섬",
+      "kind": "섬",
+      "source": "https://www.twig24.com/news/travel-news/2025/01/20/20250120500203",
+      "lat": 33.506,
+      "lng": 126.953
+    },
+    {
+      "region": "제주",
+      "name": "섭지코지",
+      "desc": "기암괴석과 봉수대가 있는 해안 언덕",
+      "kind": "해안",
+      "source": "https://view.nate.com/travel/view/161333/",
+      "lat": 33.424,
+      "lng": 126.931
+    },
+    {
+      "region": "제주",
+      "name": "비자림",
+      "desc": "오래된 비자나무가 모인 숲길",
+      "kind": "숲",
+      "source": "https://www.twig24.com/news/travel-news/2025/01/20/20250120500203",
+      "lat": 33.4868,
+      "lng": 126.8079
+    },
+    {
+      "region": "제주",
+      "name": "천지연폭포",
+      "desc": "서귀포 숲 속으로 떨어지는 폭포",
+      "kind": "폭포",
+      "source": "https://www.jeju.com/blog/spots-jeju-attractions-by-region",
+      "lat": 33.247,
+      "lng": 126.5545
+    },
+    {
+      "region": "제주",
+      "name": "협재해수욕장",
+      "desc": "투명한 바다색이 빛나는 서쪽 해변",
+      "kind": "바다",
+      "source": "https://www.jeju.com/blog/spots-jeju-attractions-by-region",
+      "lat": 33.394,
+      "lng": 126.2397
+    },
+    {
+      "region": "제주",
+      "name": "국립제주박물관",
+      "desc": "제주의 역사와 문화를 담은 박물관",
+      "kind": "박물관",
+      "source": "https://www.jeju.com/blog/spots-jeju-attractions-by-region",
+      "lat": 33.5131,
+      "lng": 126.5487
     }
   ]
 }
