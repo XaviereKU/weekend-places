@@ -144,3 +144,11 @@ main { max-width: 960px; margin: 0 auto; padding: 24px 20px 48px; }
   color: var(--muted);
   padding: 40px 0;
 }
+
+/* 휴대폰 화면 */
+@media (max-width: 480px) {
+  .hero { padding: 36px 16px 28px; }
+  .hero h1 { font-size: 1.7rem; }
+  main { padding: 20px 14px 40px; }
+  .map { height: 300px; }
+}

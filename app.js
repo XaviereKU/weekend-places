@@ -30,8 +30,9 @@ function setupMap() {
     mapEl.textContent = "지도를 불러오지 못했어요. 인터넷 연결을 확인해 주세요.";
     return;
   }
-  map = L.map(mapEl, { scrollWheelZoom: false }).setView(KOREA_CENTER, 7);
-  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+  // 휴대폰에서는 한 손가락으로 쓸어도 지도가 아니라 페이지가 스크롤되게 하고, 두 손가락으로 지도를 조작
+  map = L.map(mapEl, { scrollWheelZoom: false, dragging: !L.Browser.mobile }).setView(KOREA_CENTER, 7);
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 18,
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
   }).addTo(map);
