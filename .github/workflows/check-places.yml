@@ -1,0 +1,22 @@
+name: 장소 데이터 검사
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-places:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: data/places.json 검사 (필수 항목·indoor·이미지 주소)
+        run: python scripts/check_places.py
